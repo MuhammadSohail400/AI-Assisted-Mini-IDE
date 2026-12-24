@@ -10,6 +10,7 @@ PEGASUS is a desktop-first React IDE prototype for a COAL university project. Ph
 ## Install and run
 
 ```bash
+cd frontend
 npm install
 npm run dev
 ```
@@ -19,6 +20,7 @@ Open the local URL printed by Vite (normally http://localhost:5173).
 ## Build and preview
 
 ```bash
+cd frontend
 npm run build
 npm run preview
 ```
@@ -75,6 +77,8 @@ Monaco provides match navigation, current/all replacement, and search highlights
 Ctrl+O and Ctrl+P both open the existing file picker. A command palette is not part of this frontend, so Ctrl+Shift+P is not assigned.
 
 ## Architecture
+
+The Vite application, package manifests, assets, and source code are under `frontend/`. The repository-level README and `.gitignore` remain at the root. Paths in the source tree below are relative to `frontend/`.
 
 ```text
 src/
