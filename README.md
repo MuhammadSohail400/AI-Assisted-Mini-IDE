@@ -76,6 +76,8 @@ Ctrl+O and Ctrl+P both open the existing file picker. A command palette is not p
 
 ## Architecture
 
+The current `main` branch keeps the Vite application at the repository root. Run the install, development, build, and preview commands from that root; `src/` contains the application source.
+
 ```text
 src/
   components/
